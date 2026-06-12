@@ -1,5 +1,5 @@
-
 <!-- Personal Profile -->
+
 <p align="center">
   <strong>Focusing on high-concurrency rendering, ultimate memory optimization, and Apple ecosystem development. 📱💻⌚️🎙️</strong>
 </p>
@@ -10,28 +10,18 @@
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Tools
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" width="100" /><br />
-    </td>
-    <td align="center" width="120">
-      <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white" width="100" /><br />
-    </td>
-    <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Objective--C-3A4D5F?style=for-the-badge&logo=apple&logoColor=white" width="100" /><br />
-    </td>
-    <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Xcode-1575D6?style=for-the-badge&logo=xcode&logoColor=white" width="100" /><br />
-    </td>
-  </tr>
-</table>
+<!-- Core Languages & Frameworks -->
+![](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
+![](https://img.shields.io/badge/Objective--C-3A4D5F?style=flat-square&logo=apple&logoColor=white)
+![](https://img.shields.io/badge/Xcode-1575D6?style=flat-square&logo=xcode&logoColor=white)
+![](https://img.shields.io/badge/Combine-007AFF?style=flat-square&logo=apple&logoColor=white)
 
-**💡 Other expertise：**
+**💡 Other expertise:**
 - **Performance Tuning:** Proficient in Instruments and Memory Graph, specializing in memory leak detection and OOM (Out of Memory) prevention in large projects and scenarios with frequent animations.
-**High-efficiency development ecosystem:** Proficient in using AI collaboration tools (GitHub Copilot / Trae) for agile development and exploring large model API orchestration (such as Dify).
+- **High-efficiency development ecosystem:** Proficient in using AI collaboration tools (GitHub Copilot / Trae) for agile development and exploring large model API orchestration (such as Dify).
 
 ---
 
@@ -44,4 +34,3 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=zhaoqt521&color=007AFF&style=flat-square&label=PROFILE+VIEWS" alt="zhaoqt521 Profile Views" />
 </p>
-

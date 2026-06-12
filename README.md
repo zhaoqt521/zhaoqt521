@@ -31,6 +31,3 @@
 - **GitHub:** Interested in my open-source components or standalone applications? Feel free to submit an Issue or PR!
 - **💼 Development Philosophy:** Rejecting formalism and ineffective meetings, letting code efficiency speak for itself, focusing on providing users with a truly elegant Apple ecosystem hardware and software collaboration experience.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=zhaoqt521&color=007AFF&style=flat-square&label=PROFILE+VIEWS" alt="zhaoqt521 Profile Views" />
-</p>
